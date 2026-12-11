@@ -1,0 +1,13 @@
+[package]
+name = "excel-datetime"
+version = "0.2.0" # keep in sync with type3800.nimble
+description = "Converts TRNSYS simulation time into Excel serial datetimes"
+author = "Alex Lachance"
+license = "MIT"
+repository = "https://github.com/allachance/excel-datetime.trnsys"
+release-dll = "build/dll/ReleaseDLLs/type3800.dll"
+debug-dll = "build/dll/DebugDLLs/type3800.dll"
+types = ["3800"]
+proformas = "build/proformas"
+readme = "README.md"
+license-files = ["LICENSE"]

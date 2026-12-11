@@ -1,0 +1,34 @@
+VERSION 18
+CONSTANTS 3
+START=0
+STOP=168
+STEP=0.25
+SIMULATION START STOP STEP
+
+*-----------------------------------------
+UNIT 2 TYPE 3800 Serial Date
+PARAMETERS 2
+1    ! 1 Mode
+2025 ! 2 Reference Year
+*-----------------------------------------
+
+*-----------------------------------------
+UNIT 3 TYPE 25 Printer
+PARAMETERS 10
+STEP  ! 1 Printing interval
+START ! 2 Start time
+STOP  ! 3 Stop time
+30    ! 4 Logical unit
+0     ! 5 Units printing mode
+0     ! 6 Relative or absolute start time
+-1    ! 7 Overwrite or Append
+-1    ! 8 Print header
+0     ! 9 Delimiter
+1     ! 10 Print labels
+INPUTS 1
+2,1
+SERIAL
+ASSIGN "***.out" 30
+*-----------------------------------------
+
+END
