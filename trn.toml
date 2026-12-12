@@ -5,9 +5,16 @@ description = "Converts TRNSYS simulation time into Excel serial datetimes"
 author = "Alex Lachance"
 license = "MIT"
 repository = "https://github.com/allachance/excel-datetime.trnsys"
-release-dll = "build/dll/ReleaseDLLs/type3800.dll"
-debug-dll = "build/dll/DebugDLLs/type3800.dll"
 types = ["3800"]
-proformas = "build/proformas"
 readme = "README.md"
 license-files = ["LICENSE"]
+
+[x64]
+release-dll = "build/dll/x64/ReleaseDLLs/type3800.dll"
+debug-dll = "build/dll/x64/DebugDLLs/type3800.dll"
+proformas = "build/proformas/x64"
+
+[x86]
+release-dll = "build/dll/x86/ReleaseDLLs/type3800.dll"
+debug-dll = "build/dll/x86/DebugDLLs/type3800.dll"
+proformas = "build/proformas/x86"

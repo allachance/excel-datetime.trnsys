@@ -8,7 +8,7 @@ Type3800 bridges TRNSYS simulation outputs with spreadsheet tools such as Micros
 
 ## Requirements
 
-- TRNSYS 18 (64-bit)
+- TRNSYS 17 or 18
 
 
 ## Installation
@@ -27,13 +27,12 @@ It installs as `excel-datetime`. To update it later:
 trn update excel-datetime
 ```
 
-### Manual
+### Manually
 
-1. Download the `.trnpkg` file from
-   [GitHub Releases](https://github.com/allachance/excel-datetime.trnsys/releases).
+1. Download the relevant `.trnpkg` file from
+   [GitHub Releases](https://github.com/allachance/excel-datetime.trnsys/releases):
 2. Change its extension to `.zip` and extract it.
 3. Copy the `Studio` and `UserLib` folders into your TRNSYS directory
-   (`C:\TRNSYS18` by default).
 
 ### After installing
 
