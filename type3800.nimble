@@ -1,7 +1,7 @@
 import std/strutils
 
 # Package
-version = "0.2.0"
+version = "0.3.0"
 author = "Alex Lachance"
 description = "Converts TRNSYS simulation time into Excel serial datetimes"
 license = "MIT"
@@ -78,6 +78,8 @@ proc compileAllDlls() =
     compileDll(debugMode, arch)
 
 proc buildPackage() =
+  if "version = \"" & version & "\"" notin readFile("trn.toml"):
+    quit("trn.toml version must match type3800.nimble: " & version)
   if dirExists(distDir):
     rmDir distDir
   if dirExists(proformaDir):

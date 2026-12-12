@@ -1,6 +1,6 @@
 [package]
 name = "excel-datetime"
-version = "0.2.0" # keep in sync with type3800.nimble
+version = "0.3.0" # keep in sync with type3800.nimble
 description = "Converts TRNSYS simulation time into Excel serial datetimes"
 author = "Alex Lachance"
 license = "MIT"
